@@ -104,7 +104,8 @@ class UpdatePermissionsTest extends TestCase
         $this->artisan('update:permissions')
             ->expectsOutput('This command will update the Roles and Permissions in this system to match the defined enums.')
             ->expectsConfirmation('Continue?', 'no')
-            ->expectsOutput('Cancelled');
+            ->expectsOutput('Cancelled')
+            ->assertOk();
     }
 
     public function testWithoutInteraction(): void
