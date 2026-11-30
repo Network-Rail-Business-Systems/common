@@ -60,6 +60,7 @@ The `config/common.php` file contains the following options:
 | admin       | The list of links available on the admin index page      | array  | String[]                   |
 | controllers | Which controllers to use within common functions         | array  | role, user                 |
 | enums       | Which enums to use within common functions               | array  | permissions, roles         |
+| footer      | The list of links available in the page footer           | array  | String[]                   |
 | home        | The base resource to redirect to from the root directory | string | /home                      |
 | models      | Which models to use within common functions              | array  | permission, role, user     |
 | permissions | Which Permissions to use within common functions         | array  | access_admin, manage_users |
