@@ -21,6 +21,7 @@ use NetworkRailBusinessSystems\DirectoryLink\Exceptions\NotInDirectoryException;
 use NetworkRailBusinessSystems\DirectoryLink\Interfaces\SyncsWithDirectory;
 use NetworkRailBusinessSystems\DirectoryLink\Traits\UsesDirectory;
 use NetworkRailBusinessSystems\Entra\Interfaces\AuthenticatesWithEntra;
+use NetworkRailBusinessSystems\Entra\Models\EntraUser;
 use Spatie\Activitylog\LogOptions;
 use Spatie\Activitylog\Traits\CausesActivity;
 use Spatie\Activitylog\Traits\LogsActivity;
@@ -166,10 +167,10 @@ class User extends Authenticatable implements AuthenticatesWithEntra, SyncsWithD
     }
 
     // AuthenticatesWithEntra
-    public static function findOrCreateByAzureId(string $azureId): AuthenticatesWithEntra
+    public static function findOrCreateByEntraUser(EntraUser $entraUser): AuthenticatesWithEntra
     {
         try {
-            return static::importFromDirectory($azureId, 'id');
+            return static::importFromDirectory($entraUser->id, 'id');
         } catch (NotInDirectoryException $exception) {
             abort(403, 'You were not found in the directory; this is usually because your Entra account is new or incomplete.');
         }
