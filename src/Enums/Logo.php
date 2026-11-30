@@ -33,15 +33,18 @@ enum Logo: string implements ImageEnum
 
     public function link(): string
     {
-        return route(
-            'logos.'
+        return route($this->route());
+    }
+
+    public function route(): string
+    {
+        return 'logos.'
             . match ($this) {
                 self::Header => 'header',
                 self::Footer => 'footer',
                 self::MailHeader => 'mail.header',
                 self::MailFooter => 'mail.footer',
-            },
-        );
+            };
     }
 
     public function width(): int

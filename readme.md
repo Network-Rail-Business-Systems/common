@@ -239,6 +239,7 @@ Each `Logo` has the following methods:
 | height    | int                | The height of the logo in pixels                              |
 | link      | string             | The web accessible path for the logo                          |
 | realPath  | string             | The literal local filepath for the logo                       |
+| route     | string             | The route name for the logo                                   |
 | width     | int                | The width of the logo in pixels                               |
 
 ## Admin
