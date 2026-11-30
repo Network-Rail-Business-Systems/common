@@ -17,6 +17,11 @@ enum Logo: string implements ImageEnum
 
     case MailFooter = 'logo-mail-footer.png';
 
+    public function alt(): string
+    {
+        return 'Network Rail';
+    }
+
     public function height(): int
     {
         return match ($this) {

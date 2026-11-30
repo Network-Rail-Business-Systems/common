@@ -72,4 +72,11 @@ return [
             'route' => 'admin.users.index',
         ],
     ],
+
+    'footer' => [
+        'links' => [
+            'Privacy and cookies' => 'privacy',
+            'Help and support' => 'support-page.show',
+        ],
+    ],
 ];
