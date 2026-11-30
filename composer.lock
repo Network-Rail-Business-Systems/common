@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "00716f79f78bae35375299b4ad2b1098",
+    "content-hash": "67809e60bc282d9ef537ffd8b5eb872e",
     "packages": [
         {
             "name": "anthonyedmonds/govuk-laravel",
@@ -2935,16 +2935,16 @@
         },
         {
             "name": "networkrailbusinesssystems/entra",
-            "version": "dev-feature/auth-model",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Network-Rail-Business-Systems/entra.git",
-                "reference": "a067bd2da78a8f13aaa474da2e55599a88c4bace"
+                "reference": "938f5a4e53da8385723e965f36a6bfbb1b156d58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Network-Rail-Business-Systems/entra/zipball/a067bd2da78a8f13aaa474da2e55599a88c4bace",
-                "reference": "a067bd2da78a8f13aaa474da2e55599a88c4bace",
+                "url": "https://api.github.com/repos/Network-Rail-Business-Systems/entra/zipball/938f5a4e53da8385723e965f36a6bfbb1b156d58",
+                "reference": "938f5a4e53da8385723e965f36a6bfbb1b156d58",
                 "shasum": ""
             },
             "require": {
@@ -2993,9 +2993,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Network-Rail-Business-Systems/entra/issues",
-                "source": "https://github.com/Network-Rail-Business-Systems/entra/tree/feature/auth-model"
+                "source": "https://github.com/Network-Rail-Business-Systems/entra/tree/3.0.0"
             },
-            "time": "2026-11-30T09:56:20+00:00"
+            "time": "2026-11-30T11:49:17+00:00"
         },
         {
             "name": "networkrailbusinesssystems/support-page",
@@ -4241,16 +4241,16 @@
         },
         {
             "name": "spatie/simple-excel",
-            "version": "3.11.0",
+            "version": "3.11.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/simple-excel.git",
-                "reference": "84ce5be80ede4e76d20a75875a4e4795c8f02393"
+                "reference": "ea209cdbe5ed38fee8e49eefab07fd0b8dd7718d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/simple-excel/zipball/84ce5be80ede4e76d20a75875a4e4795c8f02393",
-                "reference": "84ce5be80ede4e76d20a75875a4e4795c8f02393",
+                "url": "https://api.github.com/repos/spatie/simple-excel/zipball/ea209cdbe5ed38fee8e49eefab07fd0b8dd7718d",
+                "reference": "ea209cdbe5ed38fee8e49eefab07fd0b8dd7718d",
                 "shasum": ""
             },
             "require": {
@@ -4289,7 +4289,7 @@
                 "spatie"
             ],
             "support": {
-                "source": "https://github.com/spatie/simple-excel/tree/3.11.0"
+                "source": "https://github.com/spatie/simple-excel/tree/3.11.1"
             },
             "funding": [
                 {
@@ -4297,7 +4297,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-19T15:08:46+00:00"
+            "time": "2026-11-30T11:46:11+00:00"
         },
         {
             "name": "symfony/clock",
@@ -10798,9 +10798,7 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "networkrailbusinesssystems/entra": 20
-    },
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
