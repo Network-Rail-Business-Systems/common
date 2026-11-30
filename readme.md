@@ -237,6 +237,7 @@ Each `Logo` has the following methods:
 | assetPath | string             | A `file://` URL for the logo, useful for embedding in e-mails |
 | download  | BinaryFileResponse | Download the logo with predefined caching                     |
 | height    | int                | The height of the logo in pixels                              |
+| link      | string             | The web accessible path for the logo                          |
 | realPath  | string             | The literal local filepath for the logo                       |
 | width     | int                | The width of the logo in pixels                               |
 

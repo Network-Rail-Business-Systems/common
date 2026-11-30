@@ -26,7 +26,7 @@
 
     <x-slot name="logos">
         <img
-            src="{{ Logo::Footer->assetPath() }}"
+            src="{{ Logo::Footer->link() }}"
             alt="{{ Logo::Footer->alt() }}"
             height="{{ Logo::Footer->height() }}"
         />
