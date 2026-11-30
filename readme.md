@@ -60,6 +60,7 @@ The `config/common.php` file contains the following options:
 | admin       | The list of links available on the admin index page      | array  | String[]                   |
 | controllers | Which controllers to use within common functions         | array  | role, user                 |
 | enums       | Which enums to use within common functions               | array  | permissions, roles         |
+| footer      | The list of links available in the page footer           | array  | String[]                   |
 | home        | The base resource to redirect to from the root directory | string | /home                      |
 | models      | Which models to use within common functions              | array  | permission, role, user     |
 | permissions | Which Permissions to use within common functions         | array  | access_admin, manage_users |
@@ -236,7 +237,9 @@ Each `Logo` has the following methods:
 | assetPath | string             | A `file://` URL for the logo, useful for embedding in e-mails |
 | download  | BinaryFileResponse | Download the logo with predefined caching                     |
 | height    | int                | The height of the logo in pixels                              |
+| link      | string             | The web accessible path for the logo                          |
 | realPath  | string             | The literal local filepath for the logo                       |
+| route     | string             | The route name for the logo                                   |
 | width     | int                | The width of the logo in pixels                               |
 
 ## Admin

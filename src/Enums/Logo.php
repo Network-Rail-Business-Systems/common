@@ -17,6 +17,11 @@ enum Logo: string implements ImageEnum
 
     case MailFooter = 'logo-mail-footer.png';
 
+    public function alt(): string
+    {
+        return 'Network Rail';
+    }
+
     public function height(): int
     {
         return match ($this) {
@@ -24,6 +29,22 @@ enum Logo: string implements ImageEnum
             Logo::Footer => 55,
             default => $this->getImageDimension(self::HEIGHT),
         };
+    }
+
+    public function link(): string
+    {
+        return route($this->route());
+    }
+
+    public function route(): string
+    {
+        return 'logos.'
+            . match ($this) {
+                self::Header => 'header',
+                self::Footer => 'footer',
+                self::MailHeader => 'mail.header',
+                self::MailFooter => 'mail.footer',
+            };
     }
 
     public function width(): int
