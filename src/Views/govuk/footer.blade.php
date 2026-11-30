@@ -5,7 +5,7 @@
 
     foreach ($links as $label => $link) {
         if (is_array($link) === false) {
-            $links[$label] = ['link' => route('$link')];
+            $links[$label] = ['link' => route($link)];
         } else {
             $links[$label]['link'] = route($link['link']);
         }
