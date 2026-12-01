@@ -66,10 +66,14 @@ The `config/common.php` file contains the following options:
 | permissions | Which Permissions to use within common functions         | array  | access_admin, manage_users |
 | policies    | Which policies to use within common functions            | array  | user                       |
 | template    | Which template group to use for views                    | string | govuk                      |
+| layout.name    | Blade view to extend when rendering forms | string\|null         | null    |
+| layout.section | Layout section to render content into     | string\|null         | null    |
 
 Where possible a default implementations has been provided for controllers, enums, models, and policies.
 
 You can set or override each implementation by providing the fully qualified name of the new implementation.
+
+The optional `layout` configuration options only apply to the Bulma templates.
 
 ### Enums
 

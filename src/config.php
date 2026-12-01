@@ -51,6 +51,15 @@ return [
      */
     'template' => 'govuk',
 
+    /**
+     * Optional parent layout used by the Bulma templates.
+     * name: Blade view to extend. section: Layout section to render content into.
+     */
+    'layout' => [
+        'name' => null,
+        'section' => null,
+    ],
+
     /** A list of personally identifiable information held in this system */
     'privacy' => [
         'Browser session information',
