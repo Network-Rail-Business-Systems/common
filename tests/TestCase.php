@@ -4,6 +4,7 @@ namespace NetworkRailBusinessSystems\Common\Tests;
 
 use AnthonyEdmonds\LaravelFind\FinderServiceProvider;
 use AnthonyEdmonds\LaravelFormBuilder\Traits\AssertsForms;
+use AnthonyEdmonds\LaravelFormBuilder\LaravelFormBuilderServiceProvider;
 use AnthonyEdmonds\LaravelTestingTraits\AssertsActivities;
 use AnthonyEdmonds\LaravelTestingTraits\AssertsFlashMessages;
 use AnthonyEdmonds\LaravelTestingTraits\AssertsOrder;
@@ -30,19 +31,23 @@ use Spatie\Permission\PermissionServiceProvider;
 
 abstract class TestCase extends BaseTestCase
 {
+    use AssertsActivities;
+    use AssertsDirectory;
+    use AssertsEntra;
     use AssertsFlashMessages;
+    use AssertsForms;
+    use AssertsOrder;
+    use AssertsPolicies;
+    use AssertsResults;
+    use AssertsValidationRules;
+    use AssertsViews;
     use GetsRawCsvs;
     use SignsInUsers;
-    use AssertsResults;
-    use AssertsPolicies;
-    use AssertsOrder;
-    use AssertsActivities;
-    use AssertsViews;
-    use AssertsForms;
-    use AssertsEntra;
-    use AssertsValidationRules;
-    use AssertsDirectory;
 
+    protected function defineEnvironment($app): void
+    {
+        $app['config']->set('form-builder.template', 'bulma');
+    }
     protected function setUp(): void
     {
         parent::setUp();
@@ -120,6 +125,7 @@ abstract class TestCase extends BaseTestCase
             PermissionServiceProvider::class,
             SupportPageProvider::class,
             DirectoryLinkServiceProvider::class,
+            LaravelFormBuilderServiceProvider::class,
         ];
     }
 

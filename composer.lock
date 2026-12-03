@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "67809e60bc282d9ef537ffd8b5eb872e",
+    "content-hash": "1554470b87ab3a71ab5e69d486a29c22",
     "packages": [
         {
             "name": "anthonyedmonds/govuk-laravel",
@@ -203,16 +203,16 @@
         },
         {
             "name": "anthonyedmonds/laravel-form-builder",
-            "version": "2.8.0",
+            "version": "2.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/AnthonyEdmonds/laravel-form-builder.git",
-                "reference": "3e3eed675bb622ba4168793ae71eec20e4e57728"
+                "reference": "256b766e013e1211da324e50b73a4c19a59a4fc1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/AnthonyEdmonds/laravel-form-builder/zipball/3e3eed675bb622ba4168793ae71eec20e4e57728",
-                "reference": "3e3eed675bb622ba4168793ae71eec20e4e57728",
+                "url": "https://api.github.com/repos/AnthonyEdmonds/laravel-form-builder/zipball/256b766e013e1211da324e50b73a4c19a59a4fc1",
+                "reference": "256b766e013e1211da324e50b73a4c19a59a4fc1",
                 "shasum": ""
             },
             "require": {
@@ -266,9 +266,9 @@
             ],
             "support": {
                 "issues": "https://github.com/AnthonyEdmonds/laravel-form-builder/issues",
-                "source": "https://github.com/AnthonyEdmonds/laravel-form-builder/tree/2.8.0"
+                "source": "https://github.com/AnthonyEdmonds/laravel-form-builder/tree/2.10.1"
             },
-            "time": "2026-11-12T07:42:55+00:00"
+            "time": "2026-12-02T15:07:18+00:00"
         },
         {
             "name": "brick/math",

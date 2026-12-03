@@ -27,9 +27,7 @@
                                 class="button is-ghost p-0"
                                 style="height: auto;"
                                 type="submit"
-                            >
-                                Clear the current banner
-                            </button>
+                            >Clear the current banner</button>
                         </form>
                     </li>
                 </ul>
@@ -46,23 +44,19 @@
             @method($method)
 
             @foreach($questions as $question)
-                <x-common::field :field="$question"/>
+                <x-form-builder::field :field="$question"/>
             @endforeach
 
             <div class="buttons">
-                <a
+                <button
                     class="button is-primary"
                     type="submit"
-                >
-                    {{ $submitButtonLabel }}
-                </a>
+                >{{ $submitButtonLabel }}</button>
 
                 <a
                     class="button"
                     href="{{ $otherButtonHref }}"
-                >
-                    {{ $otherButtonLabel }}
-                </a>
+                >{{ $otherButtonLabel }}</a>
             </div>
         </form>
     </div>
