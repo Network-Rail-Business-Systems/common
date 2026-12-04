@@ -16,7 +16,7 @@
                 method="DELETE"
             >
                 <x-govuk::button as-link>Clear the current banner</x-govuk::button>
-            </x-govuk::forma>
+            </x-govuk::form>
         </li>
     </x-govuk::ul>
 
