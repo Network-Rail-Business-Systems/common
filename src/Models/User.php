@@ -152,11 +152,7 @@ class User extends Authenticatable implements AuthenticatesWithEntra, SyncsWithD
 
     public function permission(): string
     {
-        $permission = config('common.permissions.manage_users');
-
-        return $permission instanceof \BackedEnum === true
-            ? $permission->value
-            : $permission;
+        return config('common.permissions.manage_users')->value;
     }
 
     // Impersonation

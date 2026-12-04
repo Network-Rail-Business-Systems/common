@@ -53,7 +53,8 @@ return [
 
     /**
      * Optional parent layout used by the Bulma templates.
-     * name: Blade view to extend. section: Layout section to render content into.
+     * name: Blade view to extend.
+     * section: Layout section to render content into.
      */
     'layout' => [
         'name' => null,

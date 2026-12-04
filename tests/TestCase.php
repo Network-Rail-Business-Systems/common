@@ -48,6 +48,7 @@ abstract class TestCase extends BaseTestCase
     {
         $app['config']->set('form-builder.template', 'bulma');
     }
+
     protected function setUp(): void
     {
         parent::setUp();

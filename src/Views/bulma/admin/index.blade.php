@@ -9,29 +9,19 @@
             <p>Select from one of the following options:</p>
 
             <ul>
-                @can(config('support-page.permission'))
-                    <li>
-                        <a href="{{ route('admin.support-page.index') }}">
-                            Manage support page
-                        </a>
-                    </li>
-                @endcan
+                @foreach($links as $label => $link)
+                    @if($link['permission'] !== null)
+                        @can($link['permission'])
+                    @endif
 
-                @can(config('common.permissions.manage_banner'))
                     <li>
-                        <a href="{{ route('admin.banner.create') }}">
-                            Manage system banner
-                        </a>
+                        <a href="{{ $link['route'] }}">{{ $label }}</a>
                     </li>
-                @endcan
 
-                @can(config('common.permissions.manage_users'))
-                    <li>
-                        <a href="{{ route('admin.users.index') }}">
-                            Manage Users and Roles
-                        </a>
-                    </li>
-                @endcan
+                    @if($link['permission'] !== null)
+                        @endcan
+                    @endif
+                @endforeach
             </ul>
         </div>
     </div>
