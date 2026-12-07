@@ -62,7 +62,7 @@ The `config/common.php` file contains the following options:
 | enums       | Which enums to use within common functions               | array  | permissions, roles         |
 | footer      | The list of links available in the page footer           | array  | String[]                   |
 | home        | The base resource to redirect to from the root directory | string | /home                      |
-| layout.name    | Blade view to extend when rendering forms | string\|null         | null    |
+| layout.name    | Blade view to extend when rendering content | string\|null         | null    |
 | layout.section | Layout section to render content into     | string\|null         | null    |
 | models      | Which models to use within common functions              | array  | permission, role, user     |
 | permissions | Which Permissions to use within common functions         | array  | access_admin, manage_users |
