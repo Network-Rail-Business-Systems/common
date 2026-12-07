@@ -29,6 +29,7 @@
         "php": "^8.3",
         "anthonyedmonds/laravel-find": "^6",
         "anthonyedmonds/laravel-form-builder": "^2",
+        "guzzlehttp/guzzle": "^7",
         "illuminate/support": "^13",
         "lab404/laravel-impersonate": "^1",
         "laracasts/flash": "^3",
@@ -37,8 +38,7 @@
         "networkrailbusinesssystems/entra": "^3",
         "networkrailbusinesssystems/support-page": "^5",
         "spatie/laravel-permission": "^6",
-        "spatie/simple-excel": "^3",
-        "guzzlehttp/guzzle": "^7"
+        "spatie/simple-excel": "^3"
     },
     "require-dev" : {
         "anthonyedmonds/laravel-testing-traits": "^1",
