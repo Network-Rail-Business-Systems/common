@@ -38,7 +38,7 @@ class StoreTest extends TestCase
             'ends_at' => 1,
             'ends_at-day' => 7,
             'ends_at-month' => 12,
-            'ends_at-year' => 2026,
+            'ends_at-year' => 2027,
         ]);
 
         $this->redirect = $this->controller->store($this->request);
@@ -47,7 +47,7 @@ class StoreTest extends TestCase
             [
                 'type' => 'info',
                 'message' => 'Potato',
-                'ends_at' => Carbon::create(2026, 12, 7),
+                'ends_at' => Carbon::create(2027, 12, 7),
             ],
             Cache::get(BannerController::CACHE_KEY),
         );

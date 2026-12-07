@@ -1,8 +1,11 @@
 @php
-    $roles = collect($roles->resolve(request()))
-        ->map(function ($role) {
-            return (object) $role;
-        });
+    $request = request();
+    $request->user = $user;
+
+    $roles = collect($roles->toArray($request))
+         ->map(function ($role) {
+             return (object) $role;
+         });
 @endphp
 
 <x-common::layout>
@@ -61,15 +64,11 @@
 
                 <tbody>
                     @forelse($roles as $role)
-                        @php
-                            $hasRole = $user->hasRole($role->name);
-                        @endphp
-
                         <tr>
                             <td>{{ $role->name }}</td>
                             <td>
                                 <span class="tag is-{{ $role->colour }}">
-                                    {{ $hasRole ? 'Active' : 'Inactive' }}
+                                    {{ $role->status }}
                                 </span>
                             </td>
                             <td class="has-text-right">
