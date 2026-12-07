@@ -43,9 +43,13 @@
             @csrf
             @method($method)
 
-            @foreach($questions as $question)
-                <x-form-builder::field :field="$question"/>
-            @endforeach
+            <div class="columns">
+                <div class="column is-full-mobile is-half-desktop">
+                    @foreach($questions as $question)
+                        <x-form-builder::field :field="$question"/>
+                    @endforeach
+                </div>
+            </div>
 
             <div class="buttons">
                 <button
