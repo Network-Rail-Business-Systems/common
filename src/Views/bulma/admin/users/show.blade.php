@@ -1,3 +1,10 @@
+@php
+    $roles = collect($roles->resolve(request()))
+        ->map(function ($role) {
+            return (object) $role;
+        });
+@endphp
+
 <x-common::layout>
     <div class="column is-full">
         <h1 class="title mb-3">{{ $title }}</h1>
@@ -13,11 +20,11 @@
                 @if(Route::has('impersonate') === true)
                     @canImpersonate
                         @canBeImpersonated($user)
-                        <li>
-                            <a href="{{ route('impersonate', $user) }}">
-                                Impersonate this User
-                            </a>
-                        </li>
+                            <li>
+                                <a href="{{ route('impersonate', $user) }}">
+                                    Impersonate this User
+                                </a>
+                            </li>
                         @endCanBeImpersonated
                     @endCanImpersonate
                 @endif
@@ -61,13 +68,13 @@
                         <tr>
                             <td>{{ $role->name }}</td>
                             <td>
-                                <span class="tag {{ $hasRole ? 'is-info' : 'is-light' }}">
+                                <span class="tag is-{{ $role->colour }}">
                                     {{ $hasRole ? 'Active' : 'Inactive' }}
                                 </span>
                             </td>
                             <td class="has-text-right">
                                 <form
-                                    action=""
+                                    action="{{ $role->link }}"
                                     method="POST"
                                 >
                                     @csrf
@@ -76,9 +83,7 @@
                                         class="button is-text"
                                         type="submit"
                                     >
-                                        <span class="is-sr-only">
-                                            Role
-                                        </span>
+                                        <span>{{ $role->action }} Role</span>
                                     </button>
                                 </form>
                             </td>
