@@ -7,7 +7,7 @@ use NetworkRailBusinessSystems\Common\Tests\TestCase;
 use NetworkRailBusinessSystems\Entra\Models\EntraUser;
 use Symfony\Component\HttpKernel\Exception\HttpException;
 
-class FindOrCreateByAzureIdTest extends TestCase
+class FindOrCreateByEntraUserTest extends TestCase
 {
     protected function setUp(): void
     {
