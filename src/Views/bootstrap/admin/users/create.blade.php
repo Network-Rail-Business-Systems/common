@@ -20,7 +20,7 @@
 
             <div class="buttons">
                 <button
-                    class="button is-primary"
+                    class="btn btn-primary"
                     type="submit"
                 >Import</button>
 
