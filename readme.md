@@ -73,7 +73,7 @@ Where possible a default implementations has been provided for controllers, enum
 
 You can set or override each implementation by providing the fully qualified name of the new implementation.
 
-The optional `layout` configuration options only apply to the Bulma templates.
+The optional `layout` configuration options only apply to the Bulma and Bootstrap templates.
 
 ### Enums
 

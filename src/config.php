@@ -46,6 +46,7 @@ return [
 
     /**
      * Which view templates to use, currently supports:
+     * ¬ bootstrap
      * ¬ bulma
      * ¬ govuk
      */
