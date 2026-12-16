@@ -96,8 +96,6 @@
                     @endforelse
                 </tbody>
             </table>
-
-            @yield('after-main')
         </div>
     </div>
 </x-common::layout>

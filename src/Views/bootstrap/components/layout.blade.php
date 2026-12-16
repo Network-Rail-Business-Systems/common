@@ -14,6 +14,8 @@
 <div class="card">
     <div class="card-body p-5">
         {{ $slot }}
+
+        @yield('after-main')
     </div>
 </div>
 
