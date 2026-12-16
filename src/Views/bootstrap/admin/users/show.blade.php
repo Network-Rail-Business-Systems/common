@@ -101,7 +101,7 @@
                 </tbody>
             </table>
 
-            @yield('custom-user-options')
+            @yield('after-main')
         </div>
     </div>
 </x-common::layout>
