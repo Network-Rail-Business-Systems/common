@@ -8,6 +8,10 @@
         'commonContent' => $slot,
         'commonSection' => $layoutSection,
     ])
+
+    @yield('after-main')
 @else
     {{ $slot }}
+
+    @yield('after-main')
 @endif
