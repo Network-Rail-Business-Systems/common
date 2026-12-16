@@ -96,6 +96,8 @@
                     @endforelse
                 </tbody>
             </table>
+
+            @yield('custom-user-options')
         </div>
     </div>
 </x-common::layout>
