@@ -39,6 +39,7 @@ class UserController extends Controller
             ],
             'finder' => UserFinder::find(),
             'title' => 'Manage Users',
+            'view' => config('common.layout.views', [])['admin.users.index'] ?? null,
         ]);
     }
 
@@ -58,6 +59,7 @@ class UserController extends Controller
                     ->setWidth(20),
             ],
             'title' => 'Import User',
+            'extendedView' => config('common.layout.views', [])['admin.users.create'] ?? null,
         ]);
     }
 
@@ -104,6 +106,7 @@ class UserController extends Controller
             ),
             'title' => "Manage $user->name",
             'user' => $user,
+            'extendedView' => config('common.layout.views', [])['admin.users.show'] ?? null,
         ])
             ->with($this->showWiths($user));
     }

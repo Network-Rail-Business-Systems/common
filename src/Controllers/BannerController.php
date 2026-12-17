@@ -63,6 +63,7 @@ class BannerController extends Controller
             'otherButtonHref' => route('admin.index'),
             'otherButtonMethod' => 'GET',
             'otherButtonLabel' => 'Cancel and back',
+            'view' => config('common.layout.views', [])['admin.banner.create'] ?? null,
         ]);
     }
 

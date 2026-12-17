@@ -1,4 +1,4 @@
-<x-common::layout>
+<x-common::layout :view="$view ?? null">
     <div class="col-12 mb-4">
         <h2 class="mb-0 font-weight-bold">{{ $title }}</h2>
     </div>

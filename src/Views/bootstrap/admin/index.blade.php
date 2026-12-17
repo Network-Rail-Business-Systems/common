@@ -1,4 +1,4 @@
-<x-common::layout>
+<x-common::layout :view="$view ?? null">
     <div class="col-12">
         <div class="d-flex justify-content-between flex-wrap">
             <h1 class="mb-4 font-weight-bold">{{ $title }}</h1>
