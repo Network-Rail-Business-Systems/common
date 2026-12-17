@@ -83,7 +83,5 @@
         <x-laravel-find::search-bar :finder="$finder"/>
     </div>
 
-    @if(isset($view) === true)
-        @include($view)
-    @endif
+    @yield('after-main')
 </x-common::layout>

@@ -38,7 +38,5 @@
         <p>Last reviewed on: 09/04/2026</p>
     </div>
 
-    @if(isset($view) === true)
-        @include($view)
-    @endif
+    @yield('after-main')
 </x-common::layout>

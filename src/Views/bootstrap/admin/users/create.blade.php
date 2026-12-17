@@ -34,7 +34,5 @@
             </section>
     </div>
 
-    @if(isset($view) === true)
-        @include($view)
-    @endif
+    @yield('after-main')
 </x-common::layout>
