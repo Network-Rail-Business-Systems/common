@@ -59,7 +59,7 @@ class UserController extends Controller
                     ->setWidth(20),
             ],
             'title' => 'Import User',
-            'extendedView' => config('common.layout.views', [])['admin.users.create'] ?? null,
+            'view' => config('common.layout.views', [])['admin.users.create'] ?? null,
         ]);
     }
 
@@ -106,7 +106,7 @@ class UserController extends Controller
             ),
             'title' => "Manage $user->name",
             'user' => $user,
-            'extendedView' => config('common.layout.views', [])['admin.users.show'] ?? null,
+            'view' => config('common.layout.views', [])['admin.users.show'] ?? null,
         ])
             ->with($this->showWiths($user));
     }
