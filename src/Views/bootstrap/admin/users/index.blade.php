@@ -1,4 +1,4 @@
-<x-common::layout :view="$view ?? null">
+<x-common::layout>
     <div class="col-12">
         <div class="d-flex justify-content-between flex-wrap">
             <h1 class="mb-4 font-weight-bold">{{ $title }}</h1>
@@ -79,4 +79,8 @@
             <x-laravel-find::search-bar :finder="$finder"/>
         </section>
     </div>
+
+    @if(isset($view) === true)
+        @include($view)
+    @endif
 </x-common::layout>

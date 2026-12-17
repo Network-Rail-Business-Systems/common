@@ -8,7 +8,7 @@
          });
 @endphp
 
-<x-common::layout :view="$view ?? null">
+<x-common::layout>
     <div class="column is-full">
         <h1 class="title mb-3">{{ $title }}</h1>
     </div>
@@ -98,4 +98,8 @@
             </table>
         </div>
     </div>
+
+    @if(isset($view) === true)
+        @include($view)
+    @endif
 </x-common::layout>

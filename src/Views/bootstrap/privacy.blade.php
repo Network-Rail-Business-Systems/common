@@ -1,4 +1,4 @@
-<x-common::layout :view="$view ?? null">
+<x-common::layout>
     <div class="col-12 mb-4">
         <h2 class="mb-0 font-weight-bold">{{ $title }}</h2>
     </div>
@@ -37,4 +37,8 @@
         </p>
         <p>Last reviewed on: 09/04/2026</p>
     </div>
+
+    @if(isset($view) === true)
+        @include($view)
+    @endif
 </x-common::layout>

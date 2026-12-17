@@ -14,7 +14,7 @@ class PrivacyController extends Controller
             ],
             'privacy' => config('common.privacy'),
             'title' => 'Privacy & Cookies',
-            'view' => config('common.layout.views', [])['privacy'] ?? null,
+            'view' => config('common.views.privacy') ?? null,
         ]);
     }
 }

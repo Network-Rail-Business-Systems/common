@@ -31,7 +31,7 @@ class AdminController extends Controller
             ],
             'links' => $links,
             'title' => 'Admin',
-            'view' => config('common.layout.views', [])['admin.index'] ?? null,
+            'view' => config('common.views.admin.index') ?? null,
         ]);
     }
 

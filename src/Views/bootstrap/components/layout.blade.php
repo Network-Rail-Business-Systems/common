@@ -16,10 +16,6 @@
 <div class="card">
     <div class="card-body p-5">
         {{ $slot }}
-
-        @if($view !== null)
-            @include($view)
-        @endif
     </div>
 </div>
 

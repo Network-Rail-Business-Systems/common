@@ -9,12 +9,7 @@
     @include($layoutName, [
         'commonContent' => $slot,
         'commonSection' => $layoutSection,
-        'commonExtension' => $view,
     ])
 @else
     {{ $slot }}
-
-    @if($view !== null)
-        @include($view)
-    @endif
 @endif
