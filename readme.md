@@ -64,6 +64,7 @@ The `config/common.php` file contains the following options:
 | home           | The base resource to redirect to from the root directory | string       | /home                      |
 | layout.name    | Blade view to extend when rendering content              | string\|null | null                       |
 | layout.section | Layout section to render content into                    | string\|null | null                       |
+| layout.views   | Custom Blade views to include for specific routes        | string\|null | null                       |
 | models         | Which models to use within common functions              | array        | permission, role, user     |
 | permissions    | Which Permissions to use within common functions         | array        | access_admin, manage_users |
 | policies       | Which policies to use within common functions            | array        | user                       |
@@ -200,9 +201,9 @@ Adding `use ImprovedHasAttribute` to a model adds `$fillable` and `$guarded` to 
 
 ### TestCache
 
-Adding `use TestCache` to your test will easily verify your application's caches.   
+Adding `use TestCache` to your test will easily verify your application's caches.
 
-It is recommended to do this through a specific testcase.   
+It is recommended to do this through a specific testcase.
 
 For example,
 

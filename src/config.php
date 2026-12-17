@@ -53,13 +53,23 @@ return [
     'template' => 'govuk',
 
     /**
-     * Optional parent layout used by the Bulma templates.
+     * Optional parent layout used by the Bulma and Bootstrap templates.
      * name: Blade view to extend.
      * section: Layout section to render content into.
+     * views: Custom Blade views to include for specific routes without overriding the original views.
      */
     'layout' => [
         'name' => null,
         'section' => null,
+
+        'views' => [
+            'admin.banner.create' => null,
+            'admin.index' => null,
+            'admin.users.create' => null,
+            'admin.users.index' => null,
+            'admin.users.show' => null,
+            'privacy' => null,
+        ],
     ],
 
     /** A list of personally identifiable information held in this system */
