@@ -62,19 +62,20 @@ return [
         'section' => null,
     ],
 
-    /** Custom Blade views to include for specific routes without overriding the original views. */
+    /** Custom Blades for endpoints provided by this library. */
     'views' => [
         'admin' => [
             'banner' => [
-                'create' => null,
+                'create' => 'common::admin.banner.create',
             ],
             'users' => [
-                'create' => null,
-                'index' => null,
-                'show' => null,
+                'create' => 'common::admin.users.create',
+                'index' => 'common::admin.users.index',
+                'show' => 'common::admin.users.show',
             ],
+            'index' => 'common::admin.index',
         ],
-        'privacy' => null,
+        'privacy' => 'common::privacy',
     ],
 
     /** A list of personally identifiable information held in this system */

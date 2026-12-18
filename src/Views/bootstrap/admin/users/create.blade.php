@@ -33,6 +33,4 @@
             </div>
             </section>
     </div>
-
-    @yield('after-main')
 </x-common::layout>

@@ -98,6 +98,4 @@
             </table>
         </div>
     </div>
-
-    @yield('after-main')
 </x-common::layout>

@@ -79,6 +79,4 @@
             <x-laravel-find::search-bar :finder="$finder"/>
         </section>
     </div>
-
-    @yield('after-main')
 </x-common::layout>

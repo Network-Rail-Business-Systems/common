@@ -35,7 +35,7 @@ class BannerController extends Controller
         $existingBanner = Cache::get(self::CACHE_KEY) ?? self::BLANK_BANNER;
 
         return view(
-            config('common.views.admin.banner.create') ?? 'common::admin.banner.create',
+            config('common.views.admin.banner.create'),
             [
                 'title' => 'Manage system banner',
                 'questions' => [

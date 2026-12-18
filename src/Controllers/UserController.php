@@ -33,7 +33,7 @@ class UserController extends Controller
         );
 
         return view(
-            config('common.views.admin.users.index') ?? 'common::admin.users.index',
+            config('common.views.admin.users.index'),
             [
                 'breadcrumbs' => [
                     'Admin' => route('admin.index'),
@@ -53,7 +53,7 @@ class UserController extends Controller
         );
 
         return view(
-            config('common.views.admin.users.create') ?? 'common::admin.users.create',
+            config('common.views.admin.users.create'),
             [
                 'action' => route('admin.users.create'),
                 'back' => route('admin.users.index'),
@@ -100,7 +100,7 @@ class UserController extends Controller
         );
 
         return view(
-            config('common.views.admin.users.show') ?? 'common::admin.users.show',
+            config('common.views.admin.users.show'),
             [
                 'breadcrumbs' => [
                     'Admin' => route('admin.index'),
@@ -114,7 +114,7 @@ class UserController extends Controller
                 'user' => $user,
             ],
         )
-                ->with($this->showWiths($user));
+            ->with($this->showWiths($user));
     }
 
     public function export(): BinaryFileResponse

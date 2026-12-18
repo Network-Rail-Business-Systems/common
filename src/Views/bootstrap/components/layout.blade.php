@@ -1,5 +1,3 @@
-@props(['view' => null])
-
 @php
     $layoutName = config('common.layout.name');
     $layoutSection = config('common.layout.section');
@@ -15,7 +13,11 @@
 
 <div class="card">
     <div class="card-body p-5">
+        @yield('before-main')
+
         {{ $slot }}
+
+        @yield('after-main')
     </div>
 </div>
 

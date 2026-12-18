@@ -26,7 +26,7 @@ class AdminController extends Controller
         ksort($links, SORT_STRING | SORT_FLAG_CASE);
 
         return view(
-            config('common.views.admin.index') ?? 'common::admin.index',
+            config('common.views.admin.index'),
             [
                 'breadcrumbs' => [
                     'Admin' => route('admin.index'),

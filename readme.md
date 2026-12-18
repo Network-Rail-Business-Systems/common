@@ -68,7 +68,7 @@ The `config/common.php` file contains the following options:
 | permissions    | Which Permissions to use within common functions         | array        | access_admin, manage_users |
 | policies       | Which policies to use within common functions            | array        | user                       |
 | template       | Which template group to use for views                    | string       | govuk                      |
-| views          | Custom Blade views to include for specific routes        | string\|null | null                       |
+| views          | Custom Blade views to include for specific routes        | string       | null                       |
 
 Where possible a default implementations has been provided for controllers, enums, models, and policies.
 

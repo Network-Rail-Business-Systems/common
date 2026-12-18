@@ -37,6 +37,4 @@
             <p>Last reviewed on: 09/04/2026</p>
         </div>
     </div>
-
-    @yield('after-main')
 </x-common::layout>

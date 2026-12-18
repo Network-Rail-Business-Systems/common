@@ -27,6 +27,4 @@
             </div>
         </form>
     </div>
-
-    @yield('after-main')
 </x-common::layout>
