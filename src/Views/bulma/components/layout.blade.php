@@ -3,13 +3,20 @@
     $layoutSection = config('common.layout.section');
 @endphp
 
-@if($layoutName !== null && $layoutSection !== null)
-    @include($layoutName, [
-        'commonContent' => $slot,
-        'commonSection' => $layoutSection,
-        'commonBeforeMain' => $__env->yieldContent('before-main'),
-        'commonAfterMain' => $__env->yieldContent('after-main'),
-    ])
-@else
-    {{ $slot }}
+@if($layoutName !== null)
+    @extends($layoutName)
+@endif
+
+@if($layoutSection !== null)
+    @section($layoutSection)
+@endif
+
+@yield('before-main')
+
+{{ $slot }}
+
+@yield('after-main')
+
+@if($layoutSection !== null)
+    @endsection
 @endif

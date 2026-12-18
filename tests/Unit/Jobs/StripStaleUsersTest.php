@@ -33,11 +33,12 @@ class StripStaleUsersTest extends TestCase
             ]);
 
         $this->job = new StripStaleUsers();
-        $this->job->handle();
     }
 
     public function test(): void
     {
+        $this->job->handle();
+
         $this->assertFalse(
             $this->user->roles()->exists(),
         );
@@ -48,5 +49,21 @@ class StripStaleUsersTest extends TestCase
                 return $mail->user->is($this->user) === true;
             },
         );
+    }
+
+    public function testWithInvalidUserModel(): void
+    {
+        config()->set(
+            'common.models.user',
+            \stdClass::class,
+        );
+
+        $this->job->handle();
+
+        $this->assertTrue(
+            $this->user->roles()->exists(),
+        );
+
+        Mail::assertNothingQueued();
     }
 }
