@@ -53,14 +53,19 @@ abstract class TestCase extends BaseTestCase
     {
         parent::setUp();
 
+        view()->addLocation(
+            __DIR__ . '/Views',
+        );
+
         config()->set('common.enums.permissions', Permission::class);
         config()->set('common.enums.roles', Role::class);
+        config()->set('common.layout.name', 'layout');
+        config()->set('common.models.user', User::class);
         config()->set('common.permissions.access_admin', Permission::AccessAdmin);
         config()->set('common.permissions.impersonate', Permission::Impersonate);
         config()->set('common.permissions.manage_banner', Permission::ManageBanner);
         config()->set('common.permissions.manage_users', Permission::ManageUsers);
         config()->set('common.template', 'bulma');
-        config()->set('common.models.user', User::class);
 
         config()->set('activitylog.default_auth_driver', null);
         config()->set('activitylog.default_log_name', 'default');

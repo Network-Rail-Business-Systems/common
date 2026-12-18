@@ -8,12 +8,15 @@ class PrivacyController extends Controller
 {
     public function show(): View
     {
-        return view('common::privacy', [
-            'breadcrumbs' => [
-                'Privacy' => route('privacy'),
+        return view(
+            config('common.views.privacy'),
+            [
+                'breadcrumbs' => [
+                    'Privacy' => route('privacy'),
+                ],
+                'privacy' => config('common.privacy'),
+                'title' => 'Privacy & Cookies',
             ],
-            'privacy' => config('common.privacy'),
-            'title' => 'Privacy & Cookies',
-        ]);
+        );
     }
 }
