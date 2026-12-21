@@ -13,7 +13,7 @@
 
 @yield('before-main')
 
-{{ $slot }}
+@yield('main')
 
 @yield('after-main')
 

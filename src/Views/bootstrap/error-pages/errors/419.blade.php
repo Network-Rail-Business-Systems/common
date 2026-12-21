@@ -1,4 +1,4 @@
-@extends('common::errors.error', [
+@extends('common::error-pages.errors.error', [
     'title' => 'Sorry, that page has expired',
     'status_code' => '419',
     'status_message' => 'Page Expired',

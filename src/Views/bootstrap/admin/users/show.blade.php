@@ -1,3 +1,5 @@
+@extends('common::layout')
+
 @php
     $request = request();
     $request->user = $user;
@@ -8,7 +10,7 @@
          });
 @endphp
 
-<x-common::layout>
+@section('main')
     <div class="col-12">
         <div class="d-flex justify-content-between flex-wrap">
             <h1 class="mb-4 font-weight-bold">{{ $title }}</h1>
@@ -102,4 +104,4 @@
             </table>
         </div>
     </div>
-</x-common::layout>
+@endsection

@@ -235,6 +235,9 @@ class CommonServiceProvider extends ServiceProvider
             'common',
         );
 
-        config()->push('view.paths', $path);
+        config()->prepend(
+            'view.paths',
+            $path . '/error-pages',
+        );
     }
 }
