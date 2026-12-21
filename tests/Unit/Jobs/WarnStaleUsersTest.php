@@ -9,6 +9,7 @@ use NetworkRailBusinessSystems\Common\Mail\WarnStaleUser;
 use NetworkRailBusinessSystems\Common\Models\User;
 use NetworkRailBusinessSystems\Common\Tests\Enums\Role;
 use NetworkRailBusinessSystems\Common\Tests\TestCase;
+use stdClass;
 
 class WarnStaleUsersTest extends TestCase
 {
@@ -69,7 +70,7 @@ class WarnStaleUsersTest extends TestCase
     {
         config()->set(
             'common.models.user',
-            \stdClass::class,
+            stdClass::class,
         );
 
         $this->job->handle();

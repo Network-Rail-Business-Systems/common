@@ -3,9 +3,7 @@
     $layoutSection = config('common.layout.section');
 @endphp
 
-@if($layoutName !== null)
-    @extends($layoutName)
-@endif
+@extends($layoutName !== null ? $layoutName : 'common::fallback-layout')
 
 @if($layoutSection !== null)
     @section($layoutSection)

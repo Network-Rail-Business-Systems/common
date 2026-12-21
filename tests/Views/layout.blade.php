@@ -1,3 +1,0 @@
-{{-- Test Layout --}}
-
-@yield('content')

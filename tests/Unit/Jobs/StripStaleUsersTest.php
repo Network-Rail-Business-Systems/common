@@ -9,6 +9,7 @@ use NetworkRailBusinessSystems\Common\Mail\StripStaleUser;
 use NetworkRailBusinessSystems\Common\Models\User;
 use NetworkRailBusinessSystems\Common\Tests\Enums\Role;
 use NetworkRailBusinessSystems\Common\Tests\TestCase;
+use stdClass;
 
 class StripStaleUsersTest extends TestCase
 {
@@ -55,7 +56,7 @@ class StripStaleUsersTest extends TestCase
     {
         config()->set(
             'common.models.user',
-            \stdClass::class,
+            stdClass::class,
         );
 
         $this->job->handle();
