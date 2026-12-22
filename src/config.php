@@ -53,13 +53,29 @@ return [
     'template' => 'govuk',
 
     /**
-     * Optional parent layout used by the Bulma templates.
+     * Optional parent layout used by the Bulma and Bootstrap templates.
      * name: Blade view to extend.
      * section: Layout section to render content into.
      */
     'layout' => [
         'name' => null,
         'section' => null,
+    ],
+
+    /** Custom Blades for endpoints provided by this library. */
+    'views' => [
+        'admin' => [
+            'banner' => [
+                'create' => 'common::admin.banner.create',
+            ],
+            'users' => [
+                'create' => 'common::admin.users.create',
+                'index' => 'common::admin.users.index',
+                'show' => 'common::admin.users.show',
+            ],
+            'index' => 'common::admin.index',
+        ],
+        'privacy' => 'common::privacy',
     ],
 
     /** A list of personally identifiable information held in this system */

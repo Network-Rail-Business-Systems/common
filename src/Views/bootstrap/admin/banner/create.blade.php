@@ -1,4 +1,6 @@
-<x-common::layout>
+@extends('common::layout')
+
+@section('main')
     <div class="col-12">
         <div class="d-flex justify-content-between flex-wrap">
             <h1 class="mb-4 font-weight-bold">{{ $title }}</h1>
@@ -76,4 +78,4 @@
             </div>
         </section>
     </div>
-</x-common::layout>
+@endsection

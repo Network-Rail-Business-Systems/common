@@ -1,4 +1,4 @@
-@extends('common::errors.error', [
+@extends('common::error-pages.errors.error', [
     'title' => 'Sorry, that page was not found',
     'status_code' => '404',
     'status_message' => 'Not Found',

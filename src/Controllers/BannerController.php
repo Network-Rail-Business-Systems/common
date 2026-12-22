@@ -34,36 +34,39 @@ class BannerController extends Controller
 
         $existingBanner = Cache::get(self::CACHE_KEY) ?? self::BLANK_BANNER;
 
-        return view('common::admin.banner.create', [
-            'title' => 'Manage system banner',
-            'questions' => [
-                Field::radios(
-                    'type',
-                    'Which type of banner are you setting?',
-                    self::BANNER_TYPES,
-                )
-                    ->setValue($existingBanner['type']),
-                Field::input(
-                    'message',
-                    'What message would you like to put on the banner?',
-                )
-                    ->setValue($existingBanner['message']),
-                Field::date(
-                    'ends_at',
-                    'When should this banner stop being shown?',
-                )
-                    ->setValue($existingBanner['ends_at'])
-                    ->optional()
-                    ->setHint('Leave blank to show until the system cache is cleared'),
+        return view(
+            config('common.views.admin.banner.create'),
+            [
+                'title' => 'Manage system banner',
+                'questions' => [
+                    Field::radios(
+                        'type',
+                        'Which type of banner are you setting?',
+                        self::BANNER_TYPES,
+                    )
+                        ->setValue($existingBanner['type']),
+                    Field::input(
+                        'message',
+                        'What message would you like to put on the banner?',
+                    )
+                        ->setValue($existingBanner['message']),
+                    Field::date(
+                        'ends_at',
+                        'When should this banner stop being shown?',
+                    )
+                        ->setValue($existingBanner['ends_at'])
+                        ->optional()
+                        ->setHint('Leave blank to show until the system cache is cleared'),
+                ],
+                'action' => route('admin.banner.store'),
+                'method' => 'POST',
+                'submitButtonMode' => '',
+                'submitButtonLabel' => 'Save banner',
+                'otherButtonHref' => route('admin.index'),
+                'otherButtonMethod' => 'GET',
+                'otherButtonLabel' => 'Cancel and back',
             ],
-            'action' => route('admin.banner.store'),
-            'method' => 'POST',
-            'submitButtonMode' => '',
-            'submitButtonLabel' => 'Save banner',
-            'otherButtonHref' => route('admin.index'),
-            'otherButtonMethod' => 'GET',
-            'otherButtonLabel' => 'Cancel and back',
-        ]);
+        );
     }
 
     public function store(BannerRequest $request): RedirectResponse

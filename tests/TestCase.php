@@ -47,6 +47,7 @@ abstract class TestCase extends BaseTestCase
     protected function defineEnvironment($app): void
     {
         $app['config']->set('form-builder.template', 'bulma');
+        $app['config']->set('common.template', 'bulma');
     }
 
     protected function setUp(): void
@@ -55,12 +56,12 @@ abstract class TestCase extends BaseTestCase
 
         config()->set('common.enums.permissions', Permission::class);
         config()->set('common.enums.roles', Role::class);
+        config()->set('common.layout.name', 'common::favicons');
+        config()->set('common.models.user', User::class);
         config()->set('common.permissions.access_admin', Permission::AccessAdmin);
         config()->set('common.permissions.impersonate', Permission::Impersonate);
         config()->set('common.permissions.manage_banner', Permission::ManageBanner);
         config()->set('common.permissions.manage_users', Permission::ManageUsers);
-        config()->set('common.template', 'bulma');
-        config()->set('common.models.user', User::class);
 
         config()->set('activitylog.default_auth_driver', null);
         config()->set('activitylog.default_log_name', 'default');
