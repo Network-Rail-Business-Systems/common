@@ -3,18 +3,12 @@
     $layoutSection = config('common.layout.section');
 @endphp
 
-@extends($layoutName !== null ? $layoutName : 'common::fallback-layout')
+@extends($layoutName)
 
-@if($layoutSection !== null)
-    @section($layoutSection)
-@endif
+@section($layoutSection)
+    @yield('before-main')
 
-@yield('before-main')
+    @yield('main')
 
-@yield('main')
-
-@yield('after-main')
-
-@if($layoutSection !== null)
-    @endsection
-@endif
+    @yield('after-main')
+@endsection

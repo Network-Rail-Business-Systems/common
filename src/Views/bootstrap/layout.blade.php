@@ -3,22 +3,16 @@
     $layoutSection = config('common.layout.section');
 @endphp
 
-@extends($layoutName !== null ? $layoutName : 'common::fallback-layout')
+@extends($layoutName)
 
-@if($layoutSection !== null)
-    @section($layoutSection)
-@endif
+@section($layoutSection)
+    <div class="card">
+        <div class="card-body p-5">
+            @yield('before-main')
 
-<div class="card">
-    <div class="card-body p-5">
-        @yield('before-main')
+            @yield('main')
 
-        @yield('main')
-
-        @yield('after-main')
+            @yield('after-main')
+        </div>
     </div>
-</div>
-
-@if($layoutSection !== null)
-    @endsection
-@endif
+@endsection

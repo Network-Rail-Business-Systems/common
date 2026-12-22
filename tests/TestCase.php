@@ -56,6 +56,7 @@ abstract class TestCase extends BaseTestCase
 
         config()->set('common.enums.permissions', Permission::class);
         config()->set('common.enums.roles', Role::class);
+        config()->set('common.layout.name', 'common::favicons');
         config()->set('common.models.user', User::class);
         config()->set('common.permissions.access_admin', Permission::AccessAdmin);
         config()->set('common.permissions.impersonate', Permission::Impersonate);
