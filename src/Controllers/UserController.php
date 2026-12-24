@@ -32,14 +32,17 @@ class UserController extends Controller
             $userModel,
         );
 
-        return view('common::admin.users.index', [
-            'breadcrumbs' => [
-                'Admin' => route('admin.index'),
-                'Users' => route('admin.users.index'),
+        return view(
+            config('common.views.admin.users.index'),
+            [
+                'breadcrumbs' => [
+                    'Admin' => route('admin.index'),
+                    'Users' => route('admin.users.index'),
+                ],
+                'finder' => UserFinder::find(),
+                'title' => 'Manage Users',
             ],
-            'finder' => UserFinder::find(),
-            'title' => 'Manage Users',
-        ]);
+        );
     }
 
     public function create(): View
@@ -49,16 +52,19 @@ class UserController extends Controller
             $this->newUserModel(),
         );
 
-        return view('common::admin.users.create', [
-            'action' => route('admin.users.create'),
-            'back' => route('admin.users.index'),
-            'fields' => [
-                Field::input('email', 'What is their e-mail address?')
-                    ->setHint('Enter their complete e-mail address including the domain')
-                    ->setWidth(20),
+        return view(
+            config('common.views.admin.users.create'),
+            [
+                'action' => route('admin.users.create'),
+                'back' => route('admin.users.index'),
+                'fields' => [
+                    Field::input('email', 'What is their e-mail address?')
+                        ->setHint('Enter their complete e-mail address including the domain')
+                        ->setWidth(20),
+                ],
+                'title' => 'Import User',
             ],
-            'title' => 'Import User',
-        ]);
+        );
     }
 
     public function store(ImportUserRequest $request): RedirectResponse
@@ -93,18 +99,21 @@ class UserController extends Controller
             $user,
         );
 
-        return view('common::admin.users.show', [
-            'breadcrumbs' => [
-                'Admin' => route('admin.index'),
-                'Users' => route('admin.users.index'),
-                $user->name => route('admin.users.show', $user),
+        return view(
+            config('common.views.admin.users.show'),
+            [
+                'breadcrumbs' => [
+                    'Admin' => route('admin.index'),
+                    'Users' => route('admin.users.index'),
+                    $user->name => route('admin.users.show', $user),
+                ],
+                'roles' => UserRoleCollection::make(
+                    Role::query()->get(),
+                ),
+                'title' => "Manage $user->name",
+                'user' => $user,
             ],
-            'roles' => UserRoleCollection::make(
-                Role::query()->get(),
-            ),
-            'title' => "Manage $user->name",
-            'user' => $user,
-        ])
+        )
             ->with($this->showWiths($user));
     }
 

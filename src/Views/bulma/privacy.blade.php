@@ -1,4 +1,6 @@
-<x-common::layout>
+@extends('common::layout')
+
+@section('main')
     <div class="column is-full">
         <h1 class="title mb-3">{{ $title }}</h1>
     </div>
@@ -37,4 +39,4 @@
             <p>Last reviewed on: 09/04/2026</p>
         </div>
     </div>
-</x-common::layout>
+@endsection

@@ -25,13 +25,16 @@ class AdminController extends Controller
 
         ksort($links, SORT_STRING | SORT_FLAG_CASE);
 
-        return view('common::admin.index', [
-            'breadcrumbs' => [
-                'Admin' => route('admin.index'),
+        return view(
+            config('common.views.admin.index'),
+            [
+                'breadcrumbs' => [
+                    'Admin' => route('admin.index'),
+                ],
+                'links' => $links,
+                'title' => 'Admin',
             ],
-            'links' => $links,
-            'title' => 'Admin',
-        ]);
+        );
     }
 
     protected function makeLink(string $route, BackedEnum|string|null $permission): array

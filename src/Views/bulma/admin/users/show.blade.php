@@ -1,3 +1,5 @@
+@extends('common::layout')
+
 @php
     $request = request();
     $request->user = $user;
@@ -8,7 +10,7 @@
          });
 @endphp
 
-<x-common::layout>
+@section('main')
     <div class="column is-full">
         <h1 class="title mb-3">{{ $title }}</h1>
     </div>
@@ -98,4 +100,4 @@
             </table>
         </div>
     </div>
-</x-common::layout>
+@endsection

@@ -42,7 +42,7 @@ class SetupViewsTest extends TestCase
         );
 
         $this->assertStringEndsWith(
-            'common/src/Views/bulma',
+            'common/src/Views/' . config('common.template') . '/error-pages',
             config('view.paths')[0],
         );
     }

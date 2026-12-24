@@ -1,4 +1,4 @@
-@extends('common::errors.error', [
+@extends('common::error-pages.errors.error', [
     'title' => 'Sorry, this page is restricted',
     'status_code' => '401',
     'status_message' => 'Authorisation restricted',

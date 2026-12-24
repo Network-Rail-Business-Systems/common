@@ -1,4 +1,6 @@
-<x-common::layout>
+@extends('common::layout')
+
+@section('main')
     <div class="column is-full">
         <h1 class="title mb-3">{{ $title }}</h1>
     </div>
@@ -82,4 +84,4 @@
 
         <x-laravel-find::search-bar :finder="$finder"/>
     </div>
-</x-common::layout>
+@endsection

@@ -9,6 +9,7 @@ use NetworkRailBusinessSystems\Common\Mail\WarnStaleUser;
 use NetworkRailBusinessSystems\Common\Models\User;
 use NetworkRailBusinessSystems\Common\Tests\Enums\Role;
 use NetworkRailBusinessSystems\Common\Tests\TestCase;
+use stdClass;
 
 class WarnStaleUsersTest extends TestCase
 {
@@ -44,11 +45,12 @@ class WarnStaleUsersTest extends TestCase
             ]);
 
         $this->job = new WarnStaleUsers();
-        $this->job->handle();
     }
 
     public function test(): void
     {
+        $this->job->handle();
+
         Mail::assertQueued(
             WarnStaleUser::class,
             function (WarnStaleUser $mail) {
@@ -62,5 +64,17 @@ class WarnStaleUsersTest extends TestCase
                 return $mail->user->is($this->finalWarn) === true;
             },
         );
+    }
+
+    public function testWithInvalidUserModel(): void
+    {
+        config()->set(
+            'common.models.user',
+            stdClass::class,
+        );
+
+        $this->job->handle();
+
+        Mail::assertNothingQueued();
     }
 }

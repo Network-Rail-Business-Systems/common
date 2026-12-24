@@ -1,4 +1,4 @@
-@extends('common::errors.error', [
+@extends('common::error-pages.errors.error', [
     'title' => 'Whew, give me a minute...',
     'status_code' => '429',
     'status_message' => 'Too Many Requests',
